@@ -1,2 +1,2 @@
 # home-less
-Automated system we're people who are home less
+Automated system for people who are home less
